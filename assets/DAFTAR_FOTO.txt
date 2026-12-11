@@ -1,0 +1,19 @@
+logo.png        -> assets/
+background.jpg  -> assets/
+foto destinasi  -> assets/wisata/ (nama di bawah)
+
+pantai-sari-ringgung.jpg  (Pesawaran)
+taman-nasional-way-kambas.jpg  (Lampung Timur)
+islamic-center-tubaba.jpg  (Tulang Bawang Barat)
+tugu-selamat-datang-pringplengkung-pringsewu.jpg  (Pringsewu)
+labuhan-jukung-beach.jpg  (Pesisir Barat)
+pantai-sebalang.jpg  (Lampung Selatan)
+alun-alun-simpang-pematang.jpg  (Mesuji)
+chandra-super-store-metro.jpg  (Metro)
+askha-jaya-bakery-cake-shop.jpg  (Bandar Lampung)
+centro-futsal-waterboom.jpg  (Lampung Tengah)
+kawasan-wisata-cakat-raya.jpg  (Tulang Bawang )
+tugu-perahu.jpg  (Way Kanan)
+agrowisata-lembah-bambu-kuning.jpg  (Lampung Utara)
+bendungan-batu-tagi.jpg  (Tanggamus)
+temianganhill.jpg  (Lampung Barat)
